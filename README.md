@@ -23,6 +23,6 @@ npm run dev
 ```
 
 ## License
-MIT
+Proprietary. All rights reserved. Unauthorized copying, distribution, or modification is prohibited.
 
 
